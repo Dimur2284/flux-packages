@@ -1,0 +1,1 @@
+{"name": "qcalc", "code": ["args: list[str]\n", "tocalc = \" \".join(args)\n", "print(eval(tocalc))"]}
